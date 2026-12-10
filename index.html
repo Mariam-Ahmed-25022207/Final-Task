@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS ودورها ف تصميم وتنسيق المواقع الإلكترونية</title>
+  <style>
+    body {
+      font-family: Tahoma, Arial, sans-serif;
+      background-color: #eef3f8;
+      color: #222222;
+      line-height: 1.8;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .main-box {
+      max-width: 850px;
+      margin: auto;
+      background-color: #ffffff;
+      padding: 25px;
+      border-radius: 10px;
+      border: 1px solid #d8e1eb;
+    }
+
+    h1 {
+      color: #164a7a;
+      font-size: 25px;
+      margin-top: 0;
+    }
+
+    h2 {
+      color: #164a7a;
+      font-size: 20px;
+      margin-top: 24px;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 5px;
+    }
+
+    h3 {
+      color: #265d8f;
+      font-size: 17px;
+      margin-top: 16px;
+    }
+
+    p, li {
+      font-size: 15px;
+    }
+
+    .pic-area {
+      text-align: center;
+      margin: 20px 0;
+    }
+
+    .pic-area img {
+      border-radius: 8px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0;
+    }
+
+    th, td {
+      border: 1px solid #cbd5e1;
+      padding: 10px;
+      text-align: right;
+    }
+
+    th {
+      background-color: #164a7a;
+      color: #ffffff;
+    }
+
+    ul {
+      padding-right: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    a {
+      color: #164a7a;
+      word-break: break-word;
+    }
+
+    .actions {
+      margin-top: 25px;
+      padding: 15px;
+      background-color: #f4f8fc;
+      border-radius: 8px;
+      border: 1px solid #cfe0f0;
+    }
+
+    button {
+      background-color: #164a7a;
+      color: #ffffff;
+      border: none;
+      padding: 9px 15px;
+      border-radius: 6px;
+      font-size: 14px;
+      cursor: pointer;
+      margin-left: 8px;
+    }
+
+    button:hover {
+      background-color: #0e3254;
+    }
+
+    #msg {
+      margin-top: 12px;
+      font-weight: bold;
+      color: #155e43;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="main-box">
+    <h1>CSS لتنسيق وتصميم المواقع الإلكترونية</h1>
+    <p>اسم الطالبة: مريم احمد محمد عبدالرزاق</p>
+    <p>الرقم الجامعي: 2501591</p>
+
+    <h2>المقدمة</h2>
+    <p>
+        الوقتي المواقع الإلكترونية اهم وسائل للمعلومات والخدمات والتواصل بينا كاهل وأصحاب والوقتي نجاح المواقع دي مبقاش مقتصر علي محتواه إنما بيعتمد علي تنظيم العناصر وسهوله قراءتها وشكلها يشد اللي قدامها ومن هنا تأتي أهمية لغه CSS اللي بتعطي لصفحه الويب مظهرها وتنظيم النصوص والصور والزارير والمسافات والألوان
+    </p>
+    
+    <h2>صورة توضيحية</h2>
+    <div class="pic-area">
+      <img src="IMG_17035_20261105.jpg" alt="صورة توضيحية" width="300">
+    </div>
+
+    <h2>عرض الموضوع</h2>
+    <h3>يعني ايه ال CSS</h3>
+    <p>
+        هي لغة وصفيه تستخدم لتحديد طريقه عرض عناصر ال Html داخل المتصفح وهي لا تعد لغه برمجه عامه مثل ال Java script لانها لا تستخدم عاده لكتابه منطق التطبيق بل لوصف التنسيق المرئي للصفحه وتشمل مهامها تحديد الالوان والخطوط والأحجام والحدود والخلفيات والمسافات 
+    </p>
+
+    <h2>العلاقه بين ال HTML و CSS و Java script</h2>
+    <table border="1">
+        <tr>
+            <th>الموضوع</th>
+            <th>الشرح</th>
+        </tr>
+        <tr>
+            <td><strong>التنسيق الداخلي داخل العنصر</strong></td>
+            <td>ورقه انماط داخليه</td>
+        </tr>
+        <tr>
+            <td><strong>مبدا التتابع والاولويه</strong></td>
+            <td>يشير مصطلح cascading الي كيفيه تحديد القاعده التي تطبق عندما توجد اكثر من قاعده تؤثر علي العنصر يعتمد المتصفح علي عوامل مثل اهميه التصريح ودرجه الخصوصيه وترتيب القواعد.</td>
+        </tr>
+        <tr>
+            <td><strong>اهم خصائص CSS</strong></td>
+            <td>الالوان والخلفيات والخطوط والنصوص</td>
+        </tr>
+        <tr>
+            <td><strong>نموذج الصندوق</strong></td>
+            <td>تتعامل CSS مع معظم عناصر الصفحه علي انها صناديق ويتكون نموذج الصندوق من اربع اجزاء اساسيه</td>
+        </tr>
+    </table>
+
+    <h3>المحتوي، الحشو الداخلي، الحدود، الهامش الخارجي</h3>
+    <ul>
+        <li><strong>التصميم المتجاوب</strong> اسلوب يهدف الي جعل الموقع مناسب لاحجام شاشات مختلفه مثل الهواتف والاجهزه اللوحيه والحواسيب</li>
+        <li><strong>وحدات القياس في ال CSS</strong> تستخدم ال CSS واحدات متعدده لتحديد الابعاد والمسافات</li>
+        <li><strong>الحركات والانتقالات</strong> تسمح خصائص transition بتغير سلس بين حالتين التنسيق مثل تغير لون الزرار عند مرور مؤشر</li>
+        <li><strong>CSS وامكانيه الوصول</strong> تعني ان يكون الموقع قابلاً للاستخدام من اكبر عدد من الاشخاص</li>
+    </ul>
+
+    <h3>اخطاء شائعه عند استخدام ال CSS</h3>
+    <p>نسيان الفاصله المنقوطه او الاقواس،
+      استخدام محددات عامه جداً تسبب تغيرات غير مقصوده في عناصر متعدده، تكرار القواعد وتضاربها دون فهم التتابع والخصوصيه، اختيار الوان ضعيفه التباين
+    </p>
+
+    <h2>الخاتمة</h2>
+    <p>تبين لي من هذا البحث ان ال CSS عنصر اساسي في تطوير وجهات المواقع الالكترونيه فهي مسؤله عن تنظيم المظهر المرئي للعناصر وتحديد الالوان والخطوط والمسافات كما توفر ادوات مهمه مثل الصندوق والاستعلامات الاعلاميه التي تساعد المطور علي انشاء مواقع جذابه وبالتدريب المستمر يمكن بناء صفحات اكثر تنظيم ووضوح 
+         <strong>CSS</strong> 
+    </p>
+
+    <h2>المراجع</h2>
+    <ul>
+    <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">MDN Web Docs - CSS: Cascading Style Sheets</a></li>
+    <li><a href="https://developer.mozilla.org/en-US/docs/Learn/web_development/Core/Styling_basics" target="_blank">MDN Web Docs - CSS basics</a></li>
+    <li><a href="https://developer.mozilla.org/en-US/docs/Learn/web_development/Core/CSS_layout" target="_blank">MDN Web Docs - CSS layout</a></li>
+    <li><a href="https://developer.mozilla.org/en-US/docs/Learn/web_development/Core/CSS_layout/Responsive_Design" target="_blank">MDN Web Docs - Responsive design</a></li>
+    <li><a href="https://www.w3.org/Style/CSS/" target="_blank">W3C - CSS (Cascading Style Sheets)</a></li>
+    <li><a href="https://web.dev/learn/css/" target="_blank">web.dev - Learn CSS</a></li>
+</ul>
+
+<div class="actions">
+      <button id="btn1" type="button">دوسي هنا للترحيب</button>
+      <button id="btn2" type="button">غيري لون الخلفية</button>
+      <p id="msg"></p> 
+    </div>
+  </div>
+
+  <script>
+    var btn1 = document.getElementById("btn1");
+    var btn2 = document.getElementById("btn2");
+    var msg = document.getElementById("msg");
+    var changed = false;
+
+    btn1.onclick = function () {
+      msg.innerText = "أهلاً بيكِ في صفحتي عن لتنسيق وتصميم مواقع ال CSS";
+    };
+
+    btn2.onclick = function () {
+      if (changed == false) {
+        document.body.style.backgroundColor = "#dce8f5";
+        changed = true;
+      } else {
+        document.body.style.backgroundColor = "#eef3f8";
+        changed = false;
+      }
+    };
+  </script>
+
+</body>
+</html>
